@@ -1,4 +1,4 @@
-# 📂 GibberLink [For Pythonista!!]
+# 📂 GibberLink - [For Pythonista!!]
 
 Having inspired by the viral gibberlink mode video : 
 
@@ -104,4 +104,5 @@ Shashank Kanna R [linkedin](https://www.linkedin.com/in/shashank-kanna/), [githu
 Anton Pidkuiko: [threads](https://www.threads.net/@anton10xr), [linkedin](https://www.linkedin.com/in/anton-pidkuiko-7535409b), [github](https://github.com/anton10xr)
 
 Boris Starkov: [linkedin](https://www.linkedin.com/in/boris-starkov/), [github](https://github.com/PennyroyalTea)
+
 
